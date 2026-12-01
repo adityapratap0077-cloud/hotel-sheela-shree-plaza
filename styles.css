@@ -393,9 +393,9 @@ button{font-family:inherit;cursor:pointer;background:none;border:0;color:inherit
 .banq-list{list-style:none;margin-bottom:38px}
 .banq-list li{
   padding:18px 0 18px 8px;border-bottom:1px solid rgba(43,33,21,.22);font-size:16px;color:var(--txt-dark);
-  display:flex;gap:18px;align-items:baseline;transition:padding .4s var(--ease);
+  display:flex;gap:18px;align-items:baseline;transition:transform .4s var(--ease);
 }
-.banq-list li:hover{padding-left:20px}
+.banq-list li:hover{transform:translateX(12px)}
 .banq-list li i{font-style:normal;font-family:var(--serif);color:var(--gold-deep);font-size:14px;min-width:34px}
 .banq-list strong{font-weight:600}
 .terms{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--paper)}
